@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bbk3t15uk4h8g"]
+
+[node name="KillZone" type="KillZone"]
+collision_mask = 2
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 0.6
+one_shot = true
